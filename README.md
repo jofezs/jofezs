@@ -1,6 +1,12 @@
-# Hi, I'm [Your Name] 👋
+# Hi, I'm Josef 👋
 
-> [Your one-liner — e.g. "Full-stack developer who loves building clean, useful things."]
+> Full-stack developer who loves building solutions for your problems.
+
+---
+
+## 🎓 About Me
+
+I'm a B.Tech Computer Science Engineering student at IIIT Kottayam. I love turning real-world problems into clean, working solutions — whether that's a web app, a tool, or anything in between.
 
 ---
 
