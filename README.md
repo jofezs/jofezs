@@ -6,7 +6,7 @@
 
 ## 🎓 About Me
 
-I'm a final year B.Tech Computer Science Engineering student at IIIT Koattayam. I love turning real-world problems into clean, working solutions — whether that's a web app, a tool, or anything in between.
+I'm a final year B.Tech Computer Science Engineering student at IIIT Kottayam. I love turning real-world problems into clean, working solutions — whether that's a web app, a tool, or anything in between.
 
 ---
 
