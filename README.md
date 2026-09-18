@@ -43,10 +43,22 @@ I'm a final year B.Tech Computer Science Engineering student at IIIT Kottayam. I
 
 ---
 
+## 🚀 Featured Projects
+
+### [Document Intelligence Agent](https://github.com/jofezs/Document-Intelligence)
+A full-stack multimodal RAG system for PDF documents. It parses text and visual layout (tables, charts, diagrams) from PDFs, indexes them for retrieval, and answers questions using a vision-capable LLM that can look at the actual page images — not just extracted text. 100% free/local stack: no paid APIs.
+`TypeScript` `Python` `Ollama`
+
+### [AI assisted Workspace](https://github.com/jofezs/AI-powered-SaaS)
+An advanced, premium-tier AI-powered SaaS productivity platform combining Task Management, a customizable Pomodoro Timer, and an AI Copilot powered by Google Gemini (gemini-2.5-flash). Built with a modern TypeScript/MERN-style stack (MongoDB, Express, React, Node.js).
+`MongoDB` `Express` `React` `Node.js`
+
+
+
 ## 🏆 Competitive Programming
 
 [![Codeforces](https://img.shields.io/badge/Codeforces-1F8ACB?style=flat&logo=codeforces&logoColor=white)](https://codeforces.com/profile/yourusername)
-[![CodeChef](https://img.shields.io/badge/CodeChef-5B4638?style=flat&logo=codechef&logoColor=white)](https://www.codechef.com/users/yourusername) : 1343
+[![CodeChef](https://img.shields.io/badge/CodeChef-5B4638?style=flat&logo=codechef&logoColor=white)](https://www.codechef.com/users/yourusername) : 1400
 
 ---
 
